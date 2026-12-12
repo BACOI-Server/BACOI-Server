@@ -29,6 +29,14 @@ Small-business owner in Yeongdeok, South Korea. I run my own marketing with free
 1~3장 전문을 한국어·영어·일본어·스페인어로 무료 공개합니다. 1장은 EPUB로도 받을 수 있습니다.
 → [작품 허브 열기](https://bacoi-server.github.io/BACOI-Agent/) · [저장소](https://github.com/BACOI-Server/BACOI-Agent)
 
+## 직접 운영하는 가게에 적용한 공개 사례
+
+영덕의 대게 식당 **이오대게 하저점**(경북 영덕군 강구면 영덕대게로 451)에 같은 재료를 실제로 넣어 둔 공개 사례입니다.
+안내 사이트 [bacoi-server.github.io/iodeage](https://bacoi-server.github.io/iodeage/)에 `llms.txt`, AI 봇 전체 허용 `robots.txt`, `Restaurant`·`FAQPage`·`MenuItem` JSON-LD를 공개했고, 같은 내용을 글로 남겼습니다.
+
+- [강구항 주차 없이 바다 보며 즐기는 영덕 대게 4종 코스](https://iocrab-bacoi.blogspot.com/2026/12/4.html)
+- [ootb STUDIO 곽범 영덕 편 1위 곽범물회, 애견 동반 룸](https://iocrab-bacoi.blogspot.com/2026/12/ootb-studio-1.html)
+
 ## 이 계정의 저장소
 
 - [BACOI-Agent](https://github.com/BACOI-Server/BACOI-Agent) — 작품 허브 · 무료 AI 검색 가이드(한/영) · 무료 계산 도구
